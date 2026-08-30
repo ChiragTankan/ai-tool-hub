@@ -463,6 +463,15 @@
       "tagline": "AI Tools Contributor",
       "contributions": ["Added Local LLMs category with multiple tools"],
       "role": "Contributor"
+    },
+    {
+      "name": "Vostride",
+      "github": "vostride",
+      "avatar": "https://github.com/vostride.png",
+      "tagline": "Agent QA Maintainer",
+      "contributions": ["Added Agent QA under AI Coding & Development"],
+      "website": "https://github.com/vostride/agent-qa",
+      "role": "Contributor"
     }
   ]
 }
