@@ -441,6 +441,11 @@
           "title": "HackerAI",
           "url": "https://hackerai.co/",
           "description": "AI penetration testing assistant designed to assist with tasks like vulnerability analysis, ethical hacking techniques, and security research."
+        },
+        {
+          "title": "Agent QA",
+          "url": "https://github.com/vostride/agent-qa",
+          "description": "CLI for testing AI agents in browsers and terminals"
         }
       ]
     },
